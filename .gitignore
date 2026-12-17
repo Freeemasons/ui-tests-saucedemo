@@ -2,3 +2,33 @@
 __pycache__/
 *.pyc
 .venv/
+node_modules/
+test-results/
+playwright-report/
+browsers/
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build / TypeScript
+dist/
+*.tsbuildinfo
+
+# Env
+.env
+.env.*
+!.env.example
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Coverage
+coverage/
